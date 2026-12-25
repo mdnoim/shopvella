@@ -1,0 +1,541 @@
+[
+  {
+    "sku": "FL-101",
+    "name": "Tempo Runner",
+    "category": "running",
+    "price": 89,
+    "color": "Coral",
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "stock": 18,
+    "description": "Cushioned daily trainer with a breathable knit upper.",
+    "tags": [
+      "road",
+      "cushioned",
+      "neutral"
+    ],
+    "image": "/products/FL-101.webp"
+  },
+  {
+    "sku": "FL-102",
+    "name": "Drift Trail",
+    "category": "running",
+    "price": 98,
+    "color": "Moss",
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "stock": 9,
+    "description": "Grippy trail shoe with a reinforced toe and lugged outsole.",
+    "tags": [
+      "trail",
+      "grip",
+      "hiking"
+    ],
+    "image": "/products/FL-102.webp"
+  },
+  {
+    "sku": "FL-103",
+    "name": "Pacer Lite",
+    "category": "running",
+    "price": 74,
+    "color": "Sky",
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "stock": 22,
+    "description": "Lightweight shoe for short, quick runs.",
+    "tags": [
+      "road",
+      "light",
+      "beginner"
+    ],
+    "compareAt": 92,
+    "image": "/products/FL-103.webp"
+  },
+  {
+    "sku": "FL-104",
+    "name": "Meridian Carbon",
+    "category": "running",
+    "price": 168,
+    "color": "Black",
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "stock": 6,
+    "description": "Race-day shoe with a full-length carbon plate.",
+    "tags": [
+      "race",
+      "carbon",
+      "marathon"
+    ],
+    "image": "/products/FL-104.webp"
+  },
+  {
+    "sku": "FL-105",
+    "name": "Stride Daily",
+    "category": "running",
+    "price": 95,
+    "color": "Lilac",
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "stock": 14,
+    "description": "Stable, supportive shoe for everyday miles.",
+    "tags": [
+      "road",
+      "support",
+      "stability"
+    ],
+    "image": "/products/FL-105.webp"
+  },
+  {
+    "sku": "FL-201",
+    "name": "Court Classic",
+    "category": "sneakers",
+    "price": 84,
+    "color": "White",
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "stock": 25,
+    "description": "Clean leather court sneaker with a green heel tab.",
+    "tags": [
+      "leather",
+      "casual",
+      "everyday"
+    ],
+    "image": "/products/FL-201.webp"
+  },
+  {
+    "sku": "FL-202",
+    "name": "Halo High-Top",
+    "category": "sneakers",
+    "price": 112,
+    "color": "Black",
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "stock": 11,
+    "description": "Canvas high-top with a padded ankle collar.",
+    "tags": [
+      "canvas",
+      "casual",
+      "high top"
+    ],
+    "image": "/products/FL-202.webp"
+  },
+  {
+    "sku": "FL-203",
+    "name": "Arcade Low",
+    "category": "sneakers",
+    "price": 92,
+    "color": "Mustard",
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "stock": 8,
+    "description": "Suede low-top with a gum sole.",
+    "tags": [
+      "suede",
+      "retro",
+      "casual"
+    ],
+    "image": "/products/FL-203.webp"
+  },
+  {
+    "sku": "FL-204",
+    "name": "Vesper Platform",
+    "category": "sneakers",
+    "price": 118,
+    "color": "Blush",
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "stock": 7,
+    "description": "Raised platform sneaker in soft leather.",
+    "tags": [
+      "platform",
+      "leather",
+      "casual"
+    ],
+    "image": "/products/FL-204.webp"
+  },
+  {
+    "sku": "FL-205",
+    "name": "Union High",
+    "category": "sneakers",
+    "price": 104,
+    "color": "Navy",
+    "sizes": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "stock": 0,
+    "description": "Colour-blocked high-top with contrast laces.",
+    "tags": [
+      "retro",
+      "basketball",
+      "high top"
+    ],
+    "image": "/products/FL-205.webp"
+  },
+  {
+    "sku": "FL-301",
+    "name": "Harbour Denim Jacket",
+    "category": "outerwear",
+    "price": 128,
+    "color": "Indigo",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 13,
+    "description": "Mid-weight denim jacket with a boxy fit.",
+    "tags": [
+      "denim",
+      "layer",
+      "jacket"
+    ],
+    "image": "/products/FL-301.webp"
+  },
+  {
+    "sku": "FL-302",
+    "name": "Relay Bomber",
+    "category": "outerwear",
+    "price": 146,
+    "color": "Olive",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 10,
+    "description": "Water-resistant bomber with ribbed cuffs.",
+    "tags": [
+      "bomber",
+      "layer",
+      "jacket"
+    ],
+    "image": "/products/FL-302.webp"
+  },
+  {
+    "sku": "FL-303",
+    "name": "Overcast Rain Shell",
+    "category": "outerwear",
+    "price": 158,
+    "color": "Yellow",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 5,
+    "description": "Fully seam-sealed rain jacket that packs into its pocket.",
+    "tags": [
+      "rain",
+      "waterproof",
+      "jacket"
+    ],
+    "image": "/products/FL-303.webp"
+  },
+  {
+    "sku": "FL-304",
+    "name": "Loft Puffer",
+    "category": "outerwear",
+    "price": 189,
+    "color": "Rust",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 4,
+    "description": "Warm recycled-fill puffer jacket for cold days.",
+    "tags": [
+      "winter",
+      "warm",
+      "jacket",
+      "coat"
+    ],
+    "compareAt": 220,
+    "image": "/products/FL-304.webp"
+  },
+  {
+    "sku": "FL-401",
+    "name": "Everyday Heavy Tee",
+    "category": "tops",
+    "price": 32,
+    "color": "White",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 40,
+    "description": "Heavyweight organic cotton tee that keeps its shape.",
+    "tags": [
+      "cotton",
+      "basic",
+      "t-shirt"
+    ],
+    "image": "/products/FL-401.webp"
+  },
+  {
+    "sku": "FL-402",
+    "name": "Sunday Hoodie",
+    "category": "tops",
+    "price": 72,
+    "color": "Oat",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 17,
+    "description": "Brushed fleece hoodie with a roomy fit.",
+    "tags": [
+      "fleece",
+      "cosy",
+      "sweatshirt"
+    ],
+    "image": "/products/FL-402.webp"
+  },
+  {
+    "sku": "FL-403",
+    "name": "Track Zip Hoodie",
+    "category": "tops",
+    "price": 84,
+    "color": "Forest",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 12,
+    "description": "Zip hoodie with contrast drawcords.",
+    "tags": [
+      "zip",
+      "sport",
+      "sweatshirt"
+    ],
+    "image": "/products/FL-403.webp"
+  },
+  {
+    "sku": "FL-501",
+    "name": "Carpenter Trouser",
+    "category": "bottoms",
+    "price": 88,
+    "color": "Tan",
+    "sizes": [
+      "28",
+      "30",
+      "32",
+      "34",
+      "36"
+    ],
+    "stock": 15,
+    "description": "Sturdy cotton twill with a straight leg.",
+    "tags": [
+      "workwear",
+      "cotton",
+      "pants"
+    ],
+    "image": "/products/FL-501.webp"
+  },
+  {
+    "sku": "FL-502",
+    "name": "Pleated Wide Trouser",
+    "category": "bottoms",
+    "price": 94,
+    "color": "Charcoal",
+    "sizes": [
+      "28",
+      "30",
+      "32",
+      "34",
+      "36"
+    ],
+    "stock": 9,
+    "description": "Fluid wide-leg trouser with a double pleat.",
+    "tags": [
+      "smart",
+      "wide leg",
+      "pants"
+    ],
+    "image": "/products/FL-502.webp"
+  },
+  {
+    "sku": "FL-601",
+    "name": "Satin Slip Dress",
+    "category": "dresses",
+    "price": 110,
+    "color": "Emerald",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 8,
+    "description": "Bias-cut slip dress in heavy satin.",
+    "tags": [
+      "evening",
+      "satin",
+      "party"
+    ],
+    "image": "/products/FL-601.webp"
+  },
+  {
+    "sku": "FL-602",
+    "name": "Rib Midi Dress",
+    "category": "dresses",
+    "price": 96,
+    "color": "Plum",
+    "sizes": [
+      "XS",
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "stock": 10,
+    "description": "Stretch rib-knit dress with a midi hem.",
+    "tags": [
+      "knit",
+      "casual",
+      "midi"
+    ],
+    "image": "/products/FL-602.webp"
+  },
+  {
+    "sku": "FL-701",
+    "name": "Fold Beanie",
+    "category": "accessories",
+    "price": 24,
+    "color": "Cobalt",
+    "sizes": [
+      "One size"
+    ],
+    "stock": 30,
+    "description": "Fine merino beanie with a deep fold.",
+    "tags": [
+      "merino",
+      "winter",
+      "hat"
+    ],
+    "image": "/products/FL-701.webp"
+  },
+  {
+    "sku": "FL-702",
+    "name": "Market Tote",
+    "category": "accessories",
+    "price": 38,
+    "color": "Natural",
+    "sizes": [
+      "One size"
+    ],
+    "stock": 26,
+    "description": "Heavy canvas tote with an inner pocket.",
+    "tags": [
+      "canvas",
+      "bag",
+      "gift"
+    ],
+    "image": "/products/FL-702.webp"
+  },
+  {
+    "sku": "FL-703",
+    "name": "Dash Cap",
+    "category": "accessories",
+    "price": 28,
+    "color": "Red",
+    "sizes": [
+      "One size"
+    ],
+    "stock": 19,
+    "description": "Quick-dry running cap with a curved brim.",
+    "tags": [
+      "running",
+      "sun",
+      "hat"
+    ],
+    "image": "/products/FL-703.webp"
+  }
+]

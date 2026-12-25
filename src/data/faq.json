@@ -1,0 +1,120 @@
+[
+  {
+    "id": "faq-payments",
+    "type": "faq",
+    "title": "Which payment methods do you accept?",
+    "category": "orders",
+    "keywords": [
+      "pay",
+      "payment",
+      "card",
+      "visa",
+      "mastercard",
+      "paypal",
+      "apple",
+      "klarna",
+      "installments"
+    ],
+    "content": "We accept Visa, Mastercard, American Express, PayPal, Apple Pay and Google Pay."
+  },
+  {
+    "id": "faq-change-order",
+    "type": "faq",
+    "title": "Can I change or cancel my order?",
+    "category": "orders",
+    "keywords": [
+      "change",
+      "cancel",
+      "edit",
+      "address",
+      "wrong"
+    ],
+    "content": "You can change or cancel an order until it is packed, usually within 4 hours of ordering. After that, the easiest option is a free return."
+  },
+  {
+    "id": "faq-lost",
+    "type": "faq",
+    "title": "What if my parcel is late or lost?",
+    "category": "shipping",
+    "keywords": [
+      "late",
+      "lost",
+      "missing",
+      "stolen",
+      "parcel",
+      "package"
+    ],
+    "content": "If tracking hasn't moved for 5 working days, tell us and we will send a replacement or refund you in full."
+  },
+  {
+    "id": "faq-care",
+    "type": "faq",
+    "title": "How do I clean my sneakers?",
+    "category": "products",
+    "keywords": [
+      "clean",
+      "wash",
+      "care",
+      "washing",
+      "stain"
+    ],
+    "content": "Brush off dry dirt, then wipe with a damp cloth and mild soap. Please don't machine-wash leather or suede pairs."
+  },
+  {
+    "id": "faq-gift",
+    "type": "faq",
+    "title": "Do you offer gift wrapping?",
+    "category": "orders",
+    "keywords": [
+      "gift",
+      "wrap",
+      "wrapping",
+      "present",
+      "card"
+    ],
+    "content": "Yes. Gift wrapping is $5 per order and includes a handwritten note. Prices are left off the packing slip."
+  },
+  {
+    "id": "faq-restock",
+    "type": "faq",
+    "title": "When will a sold-out item come back?",
+    "category": "products",
+    "keywords": [
+      "restock",
+      "sold",
+      "stock",
+      "back",
+      "available"
+    ],
+    "content": "Most styles are restocked within 4 to 6 weeks. We can email you when your size returns."
+  },
+  {
+    "id": "faq-discount",
+    "type": "faq",
+    "title": "Do you have a first-order discount?",
+    "category": "orders",
+    "keywords": [
+      "discount",
+      "code",
+      "coupon",
+      "promo",
+      "first"
+    ],
+    "content": "New customers get 10% off their first order when they join our email list."
+  },
+  {
+    "id": "faq-materials",
+    "type": "faq",
+    "title": "Are your products sustainable?",
+    "category": "products",
+    "keywords": [
+      "sustainable",
+      "organic",
+      "recycled",
+      "vegan",
+      "material",
+      "ethical"
+    ],
+    "content": "All cotton is organic and our puffers use recycled fill. Pacer Lite and Tempo Runner contain no animal materials."
+  }
+]

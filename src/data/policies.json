@@ -1,0 +1,108 @@
+[
+  {
+    "id": "policy-returns",
+    "type": "policy",
+    "title": "Returns and refunds",
+    "category": "returns",
+    "keywords": [
+      "return",
+      "refund",
+      "exchange",
+      "window",
+      "days",
+      "back",
+      "money"
+    ],
+    "content": "You can return unworn items with their tags within 30 days of delivery. Returns are free with our prepaid label. Refunds reach your original payment method 3 to 5 working days after the parcel arrives back at our warehouse."
+  },
+  {
+    "id": "policy-exchanges",
+    "type": "policy",
+    "title": "Exchanges",
+    "category": "returns",
+    "keywords": [
+      "exchange",
+      "swap",
+      "different",
+      "size",
+      "colour"
+    ],
+    "content": "You can exchange an item for another size or colour within 30 days of delivery. We post the replacement as soon as the carrier scans your return."
+  },
+  {
+    "id": "policy-shipping",
+    "type": "policy",
+    "title": "Shipping times and costs",
+    "category": "shipping",
+    "keywords": [
+      "ship",
+      "delivery",
+      "deliver",
+      "cost",
+      "long",
+      "free",
+      "express",
+      "post"
+    ],
+    "content": "Standard shipping takes 3 to 5 working days and costs $6. It is free on orders over $75. Express shipping takes 1 to 2 working days and costs $14."
+  },
+  {
+    "id": "policy-international",
+    "type": "policy",
+    "title": "International shipping",
+    "category": "shipping",
+    "keywords": [
+      "international",
+      "abroad",
+      "country",
+      "countries",
+      "canada",
+      "europe",
+      "uk",
+      "australia",
+      "customs",
+      "duty",
+      "worldwide"
+    ],
+    "content": "We ship to 32 countries. International delivery takes 6 to 10 working days and costs a flat $18. Duties are shown at checkout, so there is nothing extra to pay on delivery."
+  },
+  {
+    "id": "policy-sizing-shoes",
+    "type": "policy",
+    "title": "Shoe sizing",
+    "category": "sizing",
+    "keywords": [
+      "shoe",
+      "sneaker",
+      "runner",
+      "size",
+      "sizing",
+      "fit",
+      "true",
+      "half",
+      "wide",
+      "narrow"
+    ],
+    "content": "Our shoes fit true to US sizing. If you are between sizes, choose the larger one for running shoes and the smaller one for casual sneakers."
+  },
+  {
+    "id": "policy-sizing-clothing",
+    "type": "policy",
+    "title": "Clothing sizing",
+    "category": "sizing",
+    "keywords": [
+      "clothing",
+      "jacket",
+      "tee",
+      "hoodie",
+      "dress",
+      "size",
+      "sizing",
+      "fit",
+      "chart",
+      "measure",
+      "chest"
+    ],
+    "content": "Clothing sizes run XS to XL. Our size M fits a 38 to 40 inch chest. Jackets have a boxy cut, so size down for a closer fit."
+  }
+]

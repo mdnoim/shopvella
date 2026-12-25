@@ -1,0 +1,97 @@
+[
+  {
+    "id": "T-0986",
+    "minutesAgo": 17,
+    "subject": "Delayed puffer needed before a trip",
+    "summary": "Order 4815 is held at the regional depot because of bad weather. It should arrive in 3 days, but Mateo leaves before then and wants another option.",
+    "priority": "high",
+    "status": "open",
+    "email": "mateo@example.com",
+    "conversationId": "C-0946"
+  },
+  {
+    "id": "T-0985",
+    "minutesAgo": 36,
+    "subject": "Change the address on order 4824",
+    "summary": "Amara entered the wrong flat number. The order hasn't been packed yet.",
+    "priority": "high",
+    "status": "in_progress",
+    "email": "amara@example.com",
+    "conversationId": "C-0944"
+  },
+  {
+    "id": "T-0984",
+    "minutesAgo": 170,
+    "subject": "Return requested 6 days after the window closed",
+    "summary": "Chloe wants to return Arcade Low from order 4739, delivered 36 days ago. They were in hospital during the return window.",
+    "priority": "normal",
+    "status": "open",
+    "email": "chloe@example.com",
+    "conversationId": "C-0936"
+  },
+  {
+    "id": "T-0983",
+    "minutesAgo": 234,
+    "subject": "Broken zip on Relay Bomber",
+    "summary": "The zip broke after three weeks (order 4754). Jonas would like a repair instead of a refund or an exchange.",
+    "priority": "normal",
+    "status": "open",
+    "email": "jonas@example.com",
+    "conversationId": "C-0933"
+  },
+  {
+    "id": "T-0982",
+    "minutesAgo": 281,
+    "subject": "Refund date for cancelled order 4809",
+    "summary": "Sofia cancelled the order before it was sent and wants to know when the refund will arrive.",
+    "priority": "normal",
+    "status": "in_progress",
+    "email": "sofia@example.com",
+    "conversationId": "C-0931"
+  },
+  {
+    "id": "T-0981",
+    "minutesAgo": 366,
+    "subject": "Wrong size sent",
+    "summary": "The shopper ordered a Fold Beanie and a size M tee, but a size L tee arrived.",
+    "priority": "normal",
+    "status": "resolved",
+    "email": "elif@example.com"
+  },
+  {
+    "id": "T-0978",
+    "minutesAgo": 1560,
+    "subject": "Restock date for Union High in size 9",
+    "summary": "The shopper wants an email when Union High is available again in size 9.",
+    "priority": "normal",
+    "status": "resolved",
+    "email": "marcus@example.com"
+  },
+  {
+    "id": "T-0977",
+    "minutesAgo": 1710,
+    "subject": "Invoice with company details",
+    "summary": "The shopper needs an invoice that shows their company name and tax number.",
+    "priority": "normal",
+    "status": "in_progress",
+    "email": "office@example.com"
+  },
+  {
+    "id": "T-0975",
+    "minutesAgo": 2980,
+    "subject": "Parcel marked delivered but not received",
+    "summary": "Tracking shows delivery to the front desk. The shopper's building has no front desk.",
+    "priority": "high",
+    "status": "resolved",
+    "email": "yuki@example.com"
+  },
+  {
+    "id": "T-0974",
+    "minutesAgo": 3205,
+    "subject": "Discount code rejected at checkout",
+    "summary": "HELLO10 didn't work because the shopper had ordered before. They asked for an exception.",
+    "priority": "normal",
+    "status": "resolved",
+    "email": "dana@example.com"
+  }
+]

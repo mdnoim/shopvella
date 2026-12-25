@@ -1,0 +1,431 @@
+{
+  "yesterdaySameTime": {
+    "conversations": 43,
+    "resolutionRate": 84,
+    "firstReplySeconds": 2.1,
+    "handoffs": 7,
+    "leads": 5
+  },
+  "days": [
+    {
+      "daysAgo": 29,
+      "resolved": 33,
+      "handedOff": 8,
+      "open": 0,
+      "firstReplySeconds": 2.8,
+      "topics": {
+        "Order tracking": 15,
+        "Product search": 10,
+        "Returns and refunds": 8,
+        "Shipping and sizing": 5,
+        "Discounts": 3
+      }
+    },
+    {
+      "daysAgo": 28,
+      "resolved": 36,
+      "handedOff": 8,
+      "open": 0,
+      "firstReplySeconds": 2.5,
+      "topics": {
+        "Order tracking": 15,
+        "Product search": 9,
+        "Returns and refunds": 10,
+        "Shipping and sizing": 7,
+        "Discounts": 3
+      }
+    },
+    {
+      "daysAgo": 27,
+      "resolved": 40,
+      "handedOff": 9,
+      "open": 0,
+      "firstReplySeconds": 2.6,
+      "topics": {
+        "Order tracking": 19,
+        "Product search": 11,
+        "Returns and refunds": 8,
+        "Shipping and sizing": 8,
+        "Discounts": 3
+      }
+    },
+    {
+      "daysAgo": 26,
+      "resolved": 30,
+      "handedOff": 8,
+      "open": 0,
+      "firstReplySeconds": 2.4,
+      "topics": {
+        "Order tracking": 12,
+        "Product search": 9,
+        "Returns and refunds": 8,
+        "Shipping and sizing": 6,
+        "Discounts": 3
+      }
+    },
+    {
+      "daysAgo": 25,
+      "resolved": 35,
+      "handedOff": 8,
+      "open": 0,
+      "firstReplySeconds": 2.5,
+      "topics": {
+        "Order tracking": 13,
+        "Product search": 11,
+        "Returns and refunds": 9,
+        "Shipping and sizing": 7,
+        "Discounts": 3
+      }
+    },
+    {
+      "daysAgo": 24,
+      "resolved": 31,
+      "handedOff": 9,
+      "open": 0,
+      "firstReplySeconds": 2.4,
+      "topics": {
+        "Order tracking": 12,
+        "Product search": 11,
+        "Returns and refunds": 7,
+        "Shipping and sizing": 7,
+        "Discounts": 3
+      }
+    },
+    {
+      "daysAgo": 23,
+      "resolved": 41,
+      "handedOff": 9,
+      "open": 0,
+      "firstReplySeconds": 2.3,
+      "topics": {
+        "Order tracking": 14,
+        "Product search": 14,
+        "Returns and refunds": 9,
+        "Shipping and sizing": 9,
+        "Discounts": 4
+      }
+    },
+    {
+      "daysAgo": 22,
+      "resolved": 31,
+      "handedOff": 7,
+      "open": 0,
+      "firstReplySeconds": 2.5,
+      "topics": {
+        "Order tracking": 12,
+        "Product search": 8,
+        "Returns and refunds": 7,
+        "Shipping and sizing": 7,
+        "Discounts": 4
+      }
+    },
+    {
+      "daysAgo": 21,
+      "resolved": 31,
+      "handedOff": 8,
+      "open": 0,
+      "firstReplySeconds": 2.3,
+      "topics": {
+        "Order tracking": 12,
+        "Product search": 11,
+        "Returns and refunds": 7,
+        "Shipping and sizing": 6,
+        "Discounts": 3
+      }
+    },
+    {
+      "daysAgo": 20,
+      "resolved": 33,
+      "handedOff": 7,
+      "open": 0,
+      "firstReplySeconds": 2.3,
+      "topics": {
+        "Order tracking": 14,
+        "Product search": 9,
+        "Returns and refunds": 8,
+        "Shipping and sizing": 6,
+        "Discounts": 3
+      }
+    },
+    {
+      "daysAgo": 19,
+      "resolved": 43,
+      "handedOff": 9,
+      "open": 0,
+      "firstReplySeconds": 2.3,
+      "topics": {
+        "Order tracking": 19,
+        "Product search": 11,
+        "Returns and refunds": 9,
+        "Shipping and sizing": 9,
+        "Discounts": 4
+      }
+    },
+    {
+      "daysAgo": 18,
+      "resolved": 33,
+      "handedOff": 6,
+      "open": 0,
+      "firstReplySeconds": 2.2,
+      "topics": {
+        "Order tracking": 12,
+        "Product search": 11,
+        "Returns and refunds": 7,
+        "Shipping and sizing": 6,
+        "Discounts": 3
+      }
+    },
+    {
+      "daysAgo": 17,
+      "resolved": 33,
+      "handedOff": 7,
+      "open": 0,
+      "firstReplySeconds": 2.2,
+      "topics": {
+        "Order tracking": 14,
+        "Product search": 9,
+        "Returns and refunds": 7,
+        "Shipping and sizing": 7,
+        "Discounts": 3
+      }
+    },
+    {
+      "daysAgo": 16,
+      "resolved": 39,
+      "handedOff": 8,
+      "open": 0,
+      "firstReplySeconds": 2.2,
+      "topics": {
+        "Order tracking": 15,
+        "Product search": 13,
+        "Returns and refunds": 10,
+        "Shipping and sizing": 6,
+        "Discounts": 3
+      }
+    },
+    {
+      "daysAgo": 15,
+      "resolved": 42,
+      "handedOff": 8,
+      "open": 0,
+      "firstReplySeconds": 2.2,
+      "topics": {
+        "Order tracking": 18,
+        "Product search": 13,
+        "Returns and refunds": 9,
+        "Shipping and sizing": 7,
+        "Discounts": 3
+      }
+    },
+    {
+      "daysAgo": 14,
+      "resolved": 34,
+      "handedOff": 6,
+      "open": 0,
+      "firstReplySeconds": 2.1,
+      "topics": {
+        "Order tracking": 15,
+        "Product search": 8,
+        "Returns and refunds": 8,
+        "Shipping and sizing": 6,
+        "Discounts": 3
+      }
+    },
+    {
+      "daysAgo": 13,
+      "resolved": 35,
+      "handedOff": 7,
+      "open": 0,
+      "firstReplySeconds": 2.1,
+      "topics": {
+        "Order tracking": 13,
+        "Product search": 10,
+        "Returns and refunds": 9,
+        "Shipping and sizing": 7,
+        "Discounts": 3
+      }
+    },
+    {
+      "daysAgo": 12,
+      "resolved": 44,
+      "handedOff": 10,
+      "open": 0,
+      "firstReplySeconds": 2.0,
+      "topics": {
+        "Order tracking": 18,
+        "Product search": 14,
+        "Returns and refunds": 9,
+        "Shipping and sizing": 8,
+        "Discounts": 5
+      }
+    },
+    {
+      "daysAgo": 11,
+      "resolved": 40,
+      "handedOff": 9,
+      "open": 0,
+      "firstReplySeconds": 2.1,
+      "topics": {
+        "Order tracking": 17,
+        "Product search": 12,
+        "Returns and refunds": 9,
+        "Shipping and sizing": 7,
+        "Discounts": 4
+      }
+    },
+    {
+      "daysAgo": 10,
+      "resolved": 35,
+      "handedOff": 8,
+      "open": 0,
+      "firstReplySeconds": 2.0,
+      "topics": {
+        "Order tracking": 16,
+        "Product search": 10,
+        "Returns and refunds": 9,
+        "Shipping and sizing": 5,
+        "Discounts": 3
+      }
+    },
+    {
+      "daysAgo": 9,
+      "resolved": 41,
+      "handedOff": 7,
+      "open": 0,
+      "firstReplySeconds": 2.0,
+      "topics": {
+        "Order tracking": 19,
+        "Product search": 9,
+        "Returns and refunds": 9,
+        "Shipping and sizing": 7,
+        "Discounts": 4
+      }
+    },
+    {
+      "daysAgo": 8,
+      "resolved": 44,
+      "handedOff": 8,
+      "open": 0,
+      "firstReplySeconds": 2.2,
+      "topics": {
+        "Order tracking": 19,
+        "Product search": 11,
+        "Returns and refunds": 10,
+        "Shipping and sizing": 8,
+        "Discounts": 4
+      }
+    },
+    {
+      "daysAgo": 7,
+      "resolved": 41,
+      "handedOff": 7,
+      "open": 0,
+      "firstReplySeconds": 2.2,
+      "topics": {
+        "Order tracking": 16,
+        "Product search": 12,
+        "Returns and refunds": 9,
+        "Shipping and sizing": 7,
+        "Discounts": 4
+      }
+    },
+    {
+      "daysAgo": 6,
+      "resolved": 36,
+      "handedOff": 7,
+      "open": 0,
+      "firstReplySeconds": 2.2,
+      "topics": {
+        "Order tracking": 16,
+        "Product search": 10,
+        "Returns and refunds": 7,
+        "Shipping and sizing": 7,
+        "Discounts": 3
+      }
+    },
+    {
+      "daysAgo": 5,
+      "resolved": 42,
+      "handedOff": 7,
+      "open": 0,
+      "firstReplySeconds": 1.9,
+      "topics": {
+        "Order tracking": 18,
+        "Product search": 10,
+        "Returns and refunds": 10,
+        "Shipping and sizing": 7,
+        "Discounts": 4
+      }
+    },
+    {
+      "daysAgo": 4,
+      "resolved": 45,
+      "handedOff": 8,
+      "open": 0,
+      "firstReplySeconds": 2.0,
+      "topics": {
+        "Order tracking": 21,
+        "Product search": 12,
+        "Returns and refunds": 8,
+        "Shipping and sizing": 7,
+        "Discounts": 5
+      }
+    },
+    {
+      "daysAgo": 3,
+      "resolved": 38,
+      "handedOff": 8,
+      "open": 0,
+      "firstReplySeconds": 2.1,
+      "topics": {
+        "Order tracking": 16,
+        "Product search": 10,
+        "Returns and refunds": 10,
+        "Shipping and sizing": 6,
+        "Discounts": 4
+      }
+    },
+    {
+      "daysAgo": 2,
+      "resolved": 39,
+      "handedOff": 7,
+      "open": 0,
+      "firstReplySeconds": 2.0,
+      "topics": {
+        "Order tracking": 16,
+        "Product search": 12,
+        "Returns and refunds": 8,
+        "Shipping and sizing": 7,
+        "Discounts": 3
+      }
+    },
+    {
+      "daysAgo": 1,
+      "resolved": 39,
+      "handedOff": 7,
+      "open": 0,
+      "firstReplySeconds": 2.0,
+      "topics": {
+        "Order tracking": 16,
+        "Product search": 11,
+        "Returns and refunds": 10,
+        "Shipping and sizing": 6,
+        "Discounts": 3
+      }
+    },
+    {
+      "daysAgo": 0,
+      "resolved": 38,
+      "handedOff": 6,
+      "open": 4,
+      "firstReplySeconds": 1.8,
+      "topics": {
+        "Order tracking": 17,
+        "Product search": 11,
+        "Returns and refunds": 9,
+        "Shipping and sizing": 7,
+        "Discounts": 4
+      }
+    }
+  ]
+}

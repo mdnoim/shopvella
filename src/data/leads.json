@@ -1,0 +1,170 @@
+[
+  {
+    "id": "L-0640",
+    "minutesAgo": 67,
+    "email": "nora@example.com",
+    "source": "Chat discount",
+    "offerCode": "HELLO10"
+  },
+  {
+    "id": "L-0639",
+    "minutesAgo": 95,
+    "email": "ravi.k@example.com",
+    "source": "Restock alert",
+    "offerCode": ""
+  },
+  {
+    "id": "L-0638",
+    "minutesAgo": 142,
+    "email": "elin.berg@example.com",
+    "source": "Chat discount",
+    "offerCode": "HELLO10"
+  },
+  {
+    "id": "L-0637",
+    "minutesAgo": 201,
+    "email": "tomas@example.com",
+    "source": "Cart reminder",
+    "offerCode": "HELLO10"
+  },
+  {
+    "id": "L-0636",
+    "minutesAgo": 263,
+    "email": "mei.chen@example.com",
+    "source": "Chat discount",
+    "offerCode": "HELLO10"
+  },
+  {
+    "id": "L-0635",
+    "minutesAgo": 318,
+    "email": "farah.a@example.com",
+    "source": "Chat discount",
+    "offerCode": "HELLO10"
+  },
+  {
+    "id": "L-0634",
+    "minutesAgo": 1490,
+    "email": "lucas.p@example.com",
+    "source": "Chat discount",
+    "offerCode": "HELLO10"
+  },
+  {
+    "id": "L-0633",
+    "minutesAgo": 1575,
+    "email": "imani@example.com",
+    "source": "Restock alert",
+    "offerCode": ""
+  },
+  {
+    "id": "L-0632",
+    "minutesAgo": 1720,
+    "email": "joel.w@example.com",
+    "source": "Chat discount",
+    "offerCode": "HELLO10"
+  },
+  {
+    "id": "L-0631",
+    "minutesAgo": 1990,
+    "email": "saskia@example.com",
+    "source": "Cart reminder",
+    "offerCode": "HELLO10"
+  },
+  {
+    "id": "L-0630",
+    "minutesAgo": 2105,
+    "email": "aiko.t@example.com",
+    "source": "Chat discount",
+    "offerCode": "HELLO10"
+  },
+  {
+    "id": "L-0629",
+    "minutesAgo": 2930,
+    "email": "ben.osei@example.com",
+    "source": "Chat discount",
+    "offerCode": "HELLO10"
+  },
+  {
+    "id": "L-0628",
+    "minutesAgo": 3010,
+    "email": "clara.v@example.com",
+    "source": "Chat discount",
+    "offerCode": "HELLO10"
+  },
+  {
+    "id": "L-0627",
+    "minutesAgo": 3190,
+    "email": "dmitri@example.com",
+    "source": "Restock alert",
+    "offerCode": ""
+  },
+  {
+    "id": "L-0626",
+    "minutesAgo": 3350,
+    "email": "noor.h@example.com",
+    "source": "Chat discount",
+    "offerCode": "HELLO10"
+  },
+  {
+    "id": "L-0625",
+    "minutesAgo": 3480,
+    "email": "pablo.r@example.com",
+    "source": "Cart reminder",
+    "offerCode": "HELLO10"
+  },
+  {
+    "id": "L-0624",
+    "minutesAgo": 3555,
+    "email": "greta@example.com",
+    "source": "Chat discount",
+    "offerCode": "HELLO10"
+  },
+  {
+    "id": "L-0623",
+    "minutesAgo": 3620,
+    "email": "hugo.l@example.com",
+    "source": "Chat discount",
+    "offerCode": "HELLO10"
+  },
+  {
+    "id": "L-0622",
+    "minutesAgo": 4400,
+    "email": "zainab@example.com",
+    "source": "Chat discount",
+    "offerCode": "HELLO10"
+  },
+  {
+    "id": "L-0621",
+    "minutesAgo": 4515,
+    "email": "owen.f@example.com",
+    "source": "Restock alert",
+    "offerCode": ""
+  },
+  {
+    "id": "L-0620",
+    "minutesAgo": 4790,
+    "email": "lena.k@example.com",
+    "source": "Chat discount",
+    "offerCode": "HELLO10"
+  },
+  {
+    "id": "L-0619",
+    "minutesAgo": 4900,
+    "email": "mira.s@example.com",
+    "source": "Cart reminder",
+    "offerCode": "HELLO10"
+  },
+  {
+    "id": "L-0618",
+    "minutesAgo": 5010,
+    "email": "theo.b@example.com",
+    "source": "Chat discount",
+    "offerCode": "HELLO10"
+  },
+  {
+    "id": "L-0617",
+    "minutesAgo": 5130,
+    "email": "anya@example.com",
+    "source": "Chat discount",
+    "offerCode": "HELLO10"
+  }
+]

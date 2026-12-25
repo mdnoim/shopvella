@@ -1,0 +1,325 @@
+[
+  {
+    "number": "4821",
+    "customer": {
+      "name": "Ines Valcourt",
+      "email": "ines@example.com"
+    },
+    "placedDaysAgo": 3,
+    "status": "in_transit",
+    "items": [
+      {
+        "sku": "FL-101",
+        "size": "8",
+        "quantity": 1
+      },
+      {
+        "sku": "FL-701",
+        "size": "One size",
+        "quantity": 1
+      }
+    ],
+    "carrier": "Northline Post",
+    "tracking": "NP48210077",
+    "shippedDaysAgo": 1,
+    "etaInDays": 1
+  },
+  {
+    "number": "4790",
+    "customer": {
+      "name": "Ines Valcourt",
+      "email": "ines@example.com"
+    },
+    "placedDaysAgo": 12,
+    "status": "delivered",
+    "items": [
+      {
+        "sku": "FL-301",
+        "size": "M",
+        "quantity": 1
+      },
+      {
+        "sku": "FL-401",
+        "size": "M",
+        "quantity": 2
+      }
+    ],
+    "carrier": "Northline Post",
+    "tracking": "NP47900031",
+    "shippedDaysAgo": 10,
+    "deliveredDaysAgo": 8
+  },
+  {
+    "number": "4712",
+    "customer": {
+      "name": "Ines Valcourt",
+      "email": "ines@example.com"
+    },
+    "placedDaysAgo": 58,
+    "status": "delivered",
+    "items": [
+      {
+        "sku": "FL-201",
+        "size": "8",
+        "quantity": 1
+      }
+    ],
+    "carrier": "Parcelway",
+    "tracking": "PW47120912",
+    "shippedDaysAgo": 56,
+    "deliveredDaysAgo": 53
+  },
+  {
+    "number": "4825",
+    "customer": {
+      "name": "Tobias Lindqvist",
+      "email": "tobias@example.com"
+    },
+    "placedDaysAgo": 0,
+    "status": "processing",
+    "items": [
+      {
+        "sku": "FL-104",
+        "size": "10",
+        "quantity": 1
+      }
+    ],
+    "etaInDays": 5
+  },
+  {
+    "number": "4824",
+    "customer": {
+      "name": "Amara Nwosu",
+      "email": "amara@example.com"
+    },
+    "placedDaysAgo": 1,
+    "status": "processing",
+    "items": [
+      {
+        "sku": "FL-601",
+        "size": "S",
+        "quantity": 1
+      },
+      {
+        "sku": "FL-702",
+        "size": "One size",
+        "quantity": 1
+      }
+    ],
+    "etaInDays": 4
+  },
+  {
+    "number": "4823",
+    "customer": {
+      "name": "Kenji Morita",
+      "email": "kenji@example.com"
+    },
+    "placedDaysAgo": 1,
+    "status": "packed",
+    "items": [
+      {
+        "sku": "FL-303",
+        "size": "L",
+        "quantity": 1
+      }
+    ],
+    "etaInDays": 4
+  },
+  {
+    "number": "4818",
+    "customer": {
+      "name": "Leila Haddad",
+      "email": "leila@example.com"
+    },
+    "placedDaysAgo": 4,
+    "status": "out_for_delivery",
+    "items": [
+      {
+        "sku": "FL-105",
+        "size": "7",
+        "quantity": 1
+      }
+    ],
+    "carrier": "Parcelway",
+    "tracking": "PW48180450",
+    "shippedDaysAgo": 2,
+    "etaInDays": 0
+  },
+  {
+    "number": "4815",
+    "customer": {
+      "name": "Mateo Ferreira",
+      "email": "mateo@example.com"
+    },
+    "placedDaysAgo": 7,
+    "status": "delayed",
+    "items": [
+      {
+        "sku": "FL-304",
+        "size": "XL",
+        "quantity": 1
+      }
+    ],
+    "carrier": "Northline Post",
+    "tracking": "NP48150218",
+    "shippedDaysAgo": 5,
+    "etaInDays": 3,
+    "note": "Held at the regional depot because of bad weather."
+  },
+  {
+    "number": "4809",
+    "customer": {
+      "name": "Sofia Brandt",
+      "email": "sofia@example.com"
+    },
+    "placedDaysAgo": 8,
+    "status": "cancelled",
+    "items": [
+      {
+        "sku": "FL-205",
+        "size": "9",
+        "quantity": 1
+      }
+    ],
+    "closedDaysAgo": 7,
+    "note": "Cancelled at the customer's request before dispatch."
+  },
+  {
+    "number": "4803",
+    "customer": {
+      "name": "Rahim Chowdhury",
+      "email": "rahim@example.com"
+    },
+    "placedDaysAgo": 10,
+    "status": "delivered",
+    "items": [
+      {
+        "sku": "FL-102",
+        "size": "11",
+        "quantity": 1
+      },
+      {
+        "sku": "FL-703",
+        "size": "One size",
+        "quantity": 1
+      }
+    ],
+    "carrier": "Parcelway",
+    "tracking": "PW48030119",
+    "shippedDaysAgo": 8,
+    "deliveredDaysAgo": 5
+  },
+  {
+    "number": "4796",
+    "customer": {
+      "name": "Hanna Kowalska",
+      "email": "hanna@example.com"
+    },
+    "placedDaysAgo": 11,
+    "status": "in_transit",
+    "items": [
+      {
+        "sku": "FL-502",
+        "size": "30",
+        "quantity": 1
+      },
+      {
+        "sku": "FL-402",
+        "size": "S",
+        "quantity": 1
+      }
+    ],
+    "carrier": "Northline Post",
+    "tracking": "NP47960664",
+    "shippedDaysAgo": 3,
+    "etaInDays": 2
+  },
+  {
+    "number": "4781",
+    "customer": {
+      "name": "Oliver Grant",
+      "email": "oliver@example.com"
+    },
+    "placedDaysAgo": 16,
+    "status": "return_in_progress",
+    "items": [
+      {
+        "sku": "FL-202",
+        "size": "9",
+        "quantity": 1
+      }
+    ],
+    "carrier": "Parcelway",
+    "tracking": "PW47810380",
+    "shippedDaysAgo": 14,
+    "deliveredDaysAgo": 11,
+    "note": "Return label sent. Waiting for the parcel to arrive back."
+  },
+  {
+    "number": "4766",
+    "customer": {
+      "name": "Priya Raman",
+      "email": "priya@example.com"
+    },
+    "placedDaysAgo": 22,
+    "status": "refunded",
+    "items": [
+      {
+        "sku": "FL-602",
+        "size": "M",
+        "quantity": 1
+      }
+    ],
+    "carrier": "Northline Post",
+    "tracking": "NP47660507",
+    "shippedDaysAgo": 20,
+    "deliveredDaysAgo": 17,
+    "closedDaysAgo": 6,
+    "note": "Refund sent to the original payment method."
+  },
+  {
+    "number": "4754",
+    "customer": {
+      "name": "Jonas Weber",
+      "email": "jonas@example.com"
+    },
+    "placedDaysAgo": 27,
+    "status": "delivered",
+    "items": [
+      {
+        "sku": "FL-302",
+        "size": "L",
+        "quantity": 1
+      }
+    ],
+    "carrier": "Parcelway",
+    "tracking": "PW47540273",
+    "shippedDaysAgo": 25,
+    "deliveredDaysAgo": 22
+  },
+  {
+    "number": "4739",
+    "customer": {
+      "name": "Chloe Martin",
+      "email": "chloe@example.com"
+    },
+    "placedDaysAgo": 41,
+    "status": "delivered",
+    "items": [
+      {
+        "sku": "FL-203",
+        "size": "7",
+        "quantity": 1
+      },
+      {
+        "sku": "FL-501",
+        "size": "32",
+        "quantity": 1
+      }
+    ],
+    "carrier": "Northline Post",
+    "tracking": "NP47390885",
+    "shippedDaysAgo": 39,
+    "deliveredDaysAgo": 36
+  }
+]

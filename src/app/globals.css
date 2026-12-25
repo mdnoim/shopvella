@@ -1,0 +1,158 @@
+@import "tailwindcss";
+
+/* Black and violet. */
+@theme {
+  --color-page: #0e0e10;
+  --color-fg: #ffffff;
+  --color-muted: #a1a1aa;
+  --color-line: rgb(255 255 255 / 0.1);
+  --color-surface: #1c1c22;
+  --color-raised: #2a2a33;
+  --color-pop: #7b61ff;
+  --color-pop-hover: #8f79ff;
+  --color-on-pop: #0e0e10;
+  --color-on-pop-mark: #ffffff;
+  --color-pop-text: #a594ff;
+  --color-tile-a: #1c1c22;
+  --color-tile-b: #1c1c22;
+  --color-band: #15151a;
+  --color-footer: #0e0e10;
+  --color-ghost: #1c1c22;
+  --color-invert: #ffffff;
+  --color-on-invert: #0e0e10;
+  --color-invert-pop: #5a3df0;
+  --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
+}
+:root {
+  --glow: rgb(123 97 255 / 0.32);
+  --glow-strong: rgb(123 97 255 / 0.7);
+  --grid-line: rgb(255 255 255 / 0.055);
+  --mark-cut: #0e0e10;
+  --brand: #7b61ff;
+  --on-brand: #0e0e10;
+  --brand-mark: #ffffff;
+  --brand-mark-cut: #0e0e10;
+  --chart-resolved: #7b61ff;
+  --chart-handoff: #d98a00;
+  --chart-open: #8d8d99;
+  --danger: #ff9b8a;
+}
+
+/* The version visitors see first: blue with white text, yellow, and black for the chat and buttons. */
+[data-theme="sky"] {
+  --color-page: #1f93dc;
+  --color-fg: #ffffff;
+  --color-muted: #ffffff;
+  --color-line: rgb(255 255 255 / 0.45);
+  --color-raised: #ffffff;
+  --color-pop: #0b0d0e;
+  --color-pop-hover: #2a3136;
+  --color-on-pop: #ffffff;
+  --color-on-pop-mark: #f8e547;
+  --color-pop-text: #ffffff;
+  --color-tile-a: #f8e547;
+  --color-tile-b: #ffffff;
+  --color-band: #f8e547;
+  --color-footer: #f8e547;
+  --color-ghost: #0b0d0e;
+  --color-invert: #0b0d0e;
+  --color-on-invert: #ffffff;
+  --color-invert-pop: #f8e547;
+  --glow: transparent;
+  --glow-strong: rgb(11 13 14 / 0.45);
+  --grid-line: rgb(255 255 255 / 0.16);
+  --mark-cut: #1f93dc;
+  --brand: #1f93dc;
+  --on-brand: #ffffff;
+  --brand-mark: #ffffff;
+  --brand-mark-cut: #1f93dc;
+}
+/* Yellow and white areas keep black text. */
+[data-theme="sky"] :is(.bg-tile-a, .bg-tile-b, .bg-band, .bg-footer) {
+  --color-fg: #0b0d0e;
+  --color-muted: #2b3a42;
+  --color-line: rgb(11 13 14 / 0.16);
+  --color-pop-text: #0b0d0e;
+}
+/* The chat and its cards stay black, like a phone on a coloured background. */
+[data-theme="sky"] .device {
+  --color-page: #000000;
+  --color-fg: #ffffff;
+  --color-muted: #a9b2b8;
+  --color-line: rgb(255 255 255 / 0.13);
+  --color-surface: #0b0d0e;
+  --color-raised: #22282c;
+  --color-pop: #1f93dc;
+  --color-on-pop: #ffffff;
+  --color-pop-text: #1f93dc;
+  color-scheme: dark;
+}
+/* Dashboard content sits on a pale background, so long lists and tables stay easy to read. */
+[data-theme="sky"] .workspace {
+  --color-page: #eff5fa;
+  --color-fg: #0b0d0e;
+  --color-muted: #4d5b65;
+  --color-line: rgb(11 13 14 / 0.13);
+  --color-surface: #ffffff;
+  --color-raised: #e4edf5;
+  --color-pop-text: #0f659f;
+  --chart-resolved: #1a86d0;
+  --chart-handoff: #d97a00;
+  --chart-open: #7b8790;
+  --danger: #b3261e;
+}
+@theme inline {
+  --font-sans: var(--font-inter-tight), "Helvetica Neue", Arial, sans-serif;
+  --font-serif: var(--font-instrument), Georgia, serif;
+}
+
+@layer base {
+  html:where([data-theme="sky"]) { color-scheme: light; }
+  html { scroll-behavior: smooth; background: var(--color-page); }
+  html:not([data-theme="sky"]) { color-scheme: dark; }
+  body { background: var(--color-page); color: var(--color-fg); font-weight: 500; }
+  section[id] { scroll-margin-top: 5.5rem; }
+  button, select, summary, label:has(input) { cursor: pointer; }
+  :focus-visible { outline: 2px solid var(--color-pop-text); outline-offset: 3px; }
+  ::selection { background: var(--color-pop); color: var(--color-on-pop); }
+}
+
+@layer components {
+  /* The one highlighted word in a heading. */
+  .accent { font-family: var(--font-serif); font-style: italic; font-weight: 400; font-size: 1.08em; letter-spacing: -0.02em; }
+  .grid-lines {
+    background-image:
+      linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+      linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
+    background-size: 72px 72px;
+    mask-image: radial-gradient(120% 90% at 70% 10%, #000 30%, transparent 78%);
+  }
+  .launcher { background: var(--brand); color: var(--brand-mark); --mark-cut: var(--brand-mark-cut); }
+  [data-theme="sky"] .launcher { outline: 3px solid #0b0d0e; }
+  [data-theme="sky"] .launcher:focus-visible { outline-offset: 4px; }
+  /* Diagonal yellow block behind the hero chat. */
+  [data-theme="sky"] .hero-split { background: #f8e547; clip-path: polygon(74% 0, 100% 0, 100% 100%, 60% 100%); }
+  @media (max-width: 1023px) { [data-theme="sky"] .hero-split { clip-path: polygon(0 62%, 100% 46%, 100% 100%, 0 100%); } }
+  /* Reset the inherited text colour wherever the background changes. */
+  [data-theme="sky"] :is(.bg-tile-a, .bg-tile-b, .bg-band, .bg-footer, .device, .workspace) { color: var(--color-fg); }
+  .workspace { background: var(--color-page); }
+  dialog.workspace { background: var(--color-surface); }
+  dialog.workspace::backdrop { background: rgb(11 13 14 / 0.6); }
+  .scroll-row { position: relative; scrollbar-width: thin; scrollbar-color: color-mix(in srgb, var(--color-fg) 30%, transparent) transparent; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html:where([data-theme="sky"]) { color-scheme: light; }
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+}
+
+/* FAQ answers ease open where the browser supports it. */
+@supports (interpolate-size: allow-keywords) {
+  .faq { interpolate-size: allow-keywords; }
+  .faq::details-content { height: 0; overflow: clip; transition: height 0.35s var(--ease-out-soft), content-visibility 0.35s allow-discrete; }
+  .faq[open]::details-content { height: auto; }
+}
+
+/* Softened text would be too faint on the blue, so it stays solid here. */
+[data-theme="sky"] :is([class*="text-fg/75"], [class*="text-fg/80"]) { color: var(--color-fg); }

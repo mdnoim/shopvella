@@ -1,0 +1,696 @@
+[
+  {
+    "id": "C-0948",
+    "minutesAgo": 4,
+    "shopper": "Leila Haddad",
+    "status": "open",
+    "tags": [
+      "Order tracking"
+    ],
+    "language": "English",
+    "messages": [
+      {
+        "role": "shopper",
+        "text": "Is my parcel coming today? Order 4818"
+      },
+      {
+        "role": "bot",
+        "text": "Yes. It's out for delivery with Parcelway and should arrive today.",
+        "attachments": [
+          {
+            "type": "order",
+            "number": "4818"
+          }
+        ]
+      },
+      {
+        "role": "shopper",
+        "text": "Can they leave it with a neighbour?"
+      },
+      {
+        "role": "bot",
+        "text": "I can't change that from here, but our team can ask the carrier. Shall I pass it on?"
+      }
+    ]
+  },
+  {
+    "id": "C-0947",
+    "minutesAgo": 11,
+    "shopper": "Tobias Lindqvist",
+    "status": "open",
+    "tags": [
+      "Order change",
+      "Sizing"
+    ],
+    "language": "English",
+    "messages": [
+      {
+        "role": "shopper",
+        "text": "I ordered the Meridian Carbon in a 10 but I think I need an 11. Order 4825"
+      },
+      {
+        "role": "bot",
+        "text": "It's still being prepared, so a change is possible.",
+        "attachments": [
+          {
+            "type": "order",
+            "number": "4825"
+          }
+        ]
+      },
+      {
+        "role": "shopper",
+        "text": "Do they run small?"
+      },
+      {
+        "role": "bot",
+        "text": "They fit true to US sizing. If you're between sizes, choose the larger one for running shoes. Would you like me to ask our team to switch it to an 11?"
+      }
+    ]
+  },
+  {
+    "id": "C-0946",
+    "minutesAgo": 19,
+    "shopper": "Mateo Ferreira",
+    "status": "handed_off",
+    "tags": [
+      "Order tracking",
+      "Late delivery"
+    ],
+    "language": "English",
+    "messages": [
+      {
+        "role": "shopper",
+        "text": "Where is my puffer?? Order 4815, it was meant to be here by now"
+      },
+      {
+        "role": "bot",
+        "text": "I'm sorry, it's delayed. Bad weather is holding it at the regional depot, and it should now arrive in 3 days.",
+        "attachments": [
+          {
+            "type": "order",
+            "number": "4815"
+          }
+        ]
+      },
+      {
+        "role": "shopper",
+        "text": "I'm travelling before then. I need a person to sort this out"
+      },
+      {
+        "role": "bot",
+        "text": "Understood. I've passed this to our support team with a summary, so you won't have to explain it again.",
+        "attachments": [
+          {
+            "type": "note",
+            "label": "Ticket T-0986",
+            "text": "Delayed puffer needed before a trip"
+          }
+        ]
+      }
+    ],
+    "ticketId": "T-0986"
+  },
+  {
+    "id": "C-0945",
+    "minutesAgo": 26,
+    "shopper": "Guest",
+    "status": "resolved",
+    "tags": [
+      "Product search"
+    ],
+    "language": "English",
+    "messages": [
+      {
+        "role": "shopper",
+        "text": "running shoes under $100, size 9"
+      },
+      {
+        "role": "bot",
+        "text": "These four come in size 9 and cost less than $100.",
+        "attachments": [
+          {
+            "type": "products",
+            "skus": [
+              "FL-103",
+              "FL-101",
+              "FL-105",
+              "FL-102"
+            ]
+          }
+        ]
+      },
+      {
+        "role": "shopper",
+        "text": "which one is best for trails?"
+      },
+      {
+        "role": "bot",
+        "text": "Drift Trail. It's made for trail running, and it's $98.",
+        "attachments": [
+          {
+            "type": "products",
+            "skus": [
+              "FL-102"
+            ]
+          }
+        ]
+      },
+      {
+        "role": "shopper",
+        "text": "great, adding it"
+      }
+    ]
+  },
+  {
+    "id": "C-0944",
+    "minutesAgo": 37,
+    "shopper": "Amara Nwosu",
+    "status": "handed_off",
+    "tags": [
+      "Order change"
+    ],
+    "language": "English",
+    "messages": [
+      {
+        "role": "shopper",
+        "text": "I put the wrong flat number on order 4824, can you change it?"
+      },
+      {
+        "role": "bot",
+        "text": "It hasn't been packed yet, so the address can still be changed. I've asked our team to do it now.",
+        "attachments": [
+          {
+            "type": "order",
+            "number": "4824"
+          },
+          {
+            "type": "note",
+            "label": "Ticket T-0985",
+            "text": "Change the address on order 4824"
+          }
+        ]
+      },
+      {
+        "role": "shopper",
+        "text": "thank you!"
+      }
+    ],
+    "ticketId": "T-0985"
+  },
+  {
+    "id": "C-0943",
+    "minutesAgo": 52,
+    "shopper": "Rahim Chowdhury",
+    "status": "resolved",
+    "tags": [
+      "Return",
+      "Sizing"
+    ],
+    "language": "English",
+    "messages": [
+      {
+        "role": "shopper",
+        "text": "The Drift Trails are too small. Can I swap them for a 12?"
+      },
+      {
+        "role": "bot",
+        "text": "Of course. Order 4803 arrived 5 days ago, so you're inside the 30-day window.",
+        "attachments": [
+          {
+            "type": "order",
+            "number": "4803"
+          }
+        ]
+      },
+      {
+        "role": "shopper",
+        "text": "Exchange please"
+      },
+      {
+        "role": "bot",
+        "text": "Your exchange is booked. Use the prepaid label, and we'll post the new pair once the carrier scans your parcel.",
+        "attachments": [
+          {
+            "type": "note",
+            "label": "Return R-0517",
+            "text": "Drift Trail, too small, exchange"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C-0942",
+    "minutesAgo": 68,
+    "shopper": "Guest",
+    "status": "resolved",
+    "tags": [
+      "Discount"
+    ],
+    "language": "English",
+    "messages": [
+      {
+        "role": "shopper",
+        "text": "any discount codes?"
+      },
+      {
+        "role": "bot",
+        "text": "Yes, 10% off your first order. Add your email and I'll show the code."
+      },
+      {
+        "role": "shopper",
+        "text": "nora@example.com"
+      },
+      {
+        "role": "bot",
+        "text": "Thanks! Here's your code: HELLO10.",
+        "attachments": [
+          {
+            "type": "note",
+            "label": "Lead saved",
+            "text": "nora@example.com"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "C-0941",
+    "minutesAgo": 84,
+    "shopper": "Guest",
+    "status": "resolved",
+    "tags": [
+      "Shipping"
+    ],
+    "language": "French",
+    "messages": [
+      {
+        "role": "shopper",
+        "text": "Bonjour, vous livrez en France ? C'est combien ?"
+      },
+      {
+        "role": "bot",
+        "text": "Oui, nous livrons dans 32 pays. La livraison internationale prend 6 à 10 jours ouvrés et coûte 18 $. Les droits de douane sont indiqués au paiement."
+      },
+      {
+        "role": "shopper",
+        "text": "Parfait, merci"
+      }
+    ]
+  },
+  {
+    "id": "C-0940",
+    "minutesAgo": 101,
+    "shopper": "Kenji Morita",
+    "status": "resolved",
+    "tags": [
+      "Order change"
+    ],
+    "language": "English",
+    "messages": [
+      {
+        "role": "shopper",
+        "text": "Can I cancel 4823?"
+      },
+      {
+        "role": "bot",
+        "text": "It's already packed, so it can't be cancelled now. When it arrives, you can send it back for free within 30 days.",
+        "attachments": [
+          {
+            "type": "order",
+            "number": "4823"
+          }
+        ]
+      },
+      {
+        "role": "shopper",
+        "text": "ok, I'll do that if I still don't want it"
+      }
+    ]
+  },
+  {
+    "id": "C-0939",
+    "minutesAgo": 118,
+    "shopper": "Guest",
+    "status": "resolved",
+    "tags": [
+      "Sizing",
+      "Product search"
+    ],
+    "language": "English",
+    "messages": [
+      {
+        "role": "shopper",
+        "text": "How does the Harbour Denim Jacket fit? I'm usually a medium"
+      },
+      {
+        "role": "bot",
+        "text": "It has a boxy cut. Our M fits a 38 to 40 inch chest, so go for an S if you'd like it closer.",
+        "attachments": [
+          {
+            "type": "products",
+            "skus": [
+              "FL-301"
+            ]
+          }
+        ]
+      },
+      {
+        "role": "shopper",
+        "text": "S it is"
+      }
+    ]
+  },
+  {
+    "id": "C-0938",
+    "minutesAgo": 133,
+    "shopper": "Priya Raman",
+    "status": "resolved",
+    "tags": [
+      "Refund"
+    ],
+    "language": "English",
+    "messages": [
+      {
+        "role": "shopper",
+        "text": "Has my refund gone through for 4766?"
+      },
+      {
+        "role": "bot",
+        "text": "Yes. The refund has been sent to your original payment method.",
+        "attachments": [
+          {
+            "type": "order",
+            "number": "4766"
+          }
+        ]
+      },
+      {
+        "role": "shopper",
+        "text": "Found it, thanks"
+      }
+    ]
+  },
+  {
+    "id": "C-0937",
+    "minutesAgo": 151,
+    "shopper": "Hanna Kowalska",
+    "status": "resolved",
+    "tags": [
+      "Order tracking"
+    ],
+    "language": "English",
+    "messages": [
+      {
+        "role": "shopper",
+        "text": "When will order 4796 get here?"
+      },
+      {
+        "role": "bot",
+        "text": "It's with Northline Post and should arrive in 2 days.",
+        "attachments": [
+          {
+            "type": "order",
+            "number": "4796"
+          }
+        ]
+      },
+      {
+        "role": "shopper",
+        "text": "Lovely"
+      }
+    ]
+  },
+  {
+    "id": "C-0936",
+    "minutesAgo": 172,
+    "shopper": "Chloe Martin",
+    "status": "handed_off",
+    "tags": [
+      "Return",
+      "Exception"
+    ],
+    "language": "English",
+    "messages": [
+      {
+        "role": "shopper",
+        "text": "I want to return the Arcade Lows from order 4739"
+      },
+      {
+        "role": "bot",
+        "text": "That order arrived 36 days ago, and our return window is 30 days, so I can't start a return for it.",
+        "attachments": [
+          {
+            "type": "order",
+            "number": "4739"
+          }
+        ]
+      },
+      {
+        "role": "shopper",
+        "text": "I was in hospital. Is there really nothing you can do?"
+      },
+      {
+        "role": "bot",
+        "text": "I'm sorry to hear that. A person should look at this, so I've sent it to our team.",
+        "attachments": [
+          {
+            "type": "note",
+            "label": "Ticket T-0984",
+            "text": "Return requested 6 days after the window closed"
+          }
+        ]
+      }
+    ],
+    "ticketId": "T-0984"
+  },
+  {
+    "id": "C-0935",
+    "minutesAgo": 190,
+    "shopper": "Guest",
+    "status": "resolved",
+    "tags": [
+      "Product search"
+    ],
+    "language": "Spanish",
+    "messages": [
+      {
+        "role": "shopper",
+        "text": "¿Tienen sudaderas con capucha?"
+      },
+      {
+        "role": "bot",
+        "text": "Sí, tenemos dos. Las dos están disponibles de la XS a la XL.",
+        "attachments": [
+          {
+            "type": "products",
+            "skus": [
+              "FL-402",
+              "FL-403"
+            ]
+          }
+        ]
+      },
+      {
+        "role": "shopper",
+        "text": "Gracias, me gusta la verde"
+      }
+    ]
+  },
+  {
+    "id": "C-0934",
+    "minutesAgo": 214,
+    "shopper": "Guest",
+    "status": "resolved",
+    "tags": [
+      "Gift wrap"
+    ],
+    "language": "English",
+    "messages": [
+      {
+        "role": "shopper",
+        "text": "do you do gift wrapping"
+      },
+      {
+        "role": "bot",
+        "text": "Yes, it's $5 per order and includes a handwritten note. We leave prices off the packing slip."
+      },
+      {
+        "role": "shopper",
+        "text": "perfect"
+      }
+    ]
+  },
+  {
+    "id": "C-0933",
+    "minutesAgo": 236,
+    "shopper": "Jonas Weber",
+    "status": "handed_off",
+    "tags": [
+      "Damaged item"
+    ],
+    "language": "English",
+    "messages": [
+      {
+        "role": "shopper",
+        "text": "The zip on my Relay Bomber broke after three weeks. Order 4754"
+      },
+      {
+        "role": "bot",
+        "text": "I'm sorry about that. You're still inside the return window, so I can book a refund or an exchange.",
+        "attachments": [
+          {
+            "type": "order",
+            "number": "4754"
+          }
+        ]
+      },
+      {
+        "role": "shopper",
+        "text": "I'd rather have it repaired"
+      },
+      {
+        "role": "bot",
+        "text": "I can't arrange repairs, but our team can tell you what's possible. I've sent them the details.",
+        "attachments": [
+          {
+            "type": "note",
+            "label": "Ticket T-0983",
+            "text": "Broken zip on Relay Bomber, repair requested"
+          }
+        ]
+      }
+    ],
+    "ticketId": "T-0983"
+  },
+  {
+    "id": "C-0932",
+    "minutesAgo": 259,
+    "shopper": "Guest",
+    "status": "resolved",
+    "tags": [
+      "Return"
+    ],
+    "language": "German",
+    "messages": [
+      {
+        "role": "shopper",
+        "text": "Was kostet eine Rücksendung?"
+      },
+      {
+        "role": "bot",
+        "text": "Rücksendungen sind kostenlos. Sie haben nach der Lieferung 30 Tage Zeit und nutzen unser vorfrankiertes Etikett."
+      },
+      {
+        "role": "shopper",
+        "text": "Super, danke"
+      }
+    ]
+  },
+  {
+    "id": "C-0931",
+    "minutesAgo": 283,
+    "shopper": "Sofia Brandt",
+    "status": "handed_off",
+    "tags": [
+      "Refund"
+    ],
+    "language": "English",
+    "messages": [
+      {
+        "role": "shopper",
+        "text": "I cancelled 4809 last week. When do I get my money back?"
+      },
+      {
+        "role": "bot",
+        "text": "I can see the order was cancelled before it was sent, but I can't see the refund date.",
+        "attachments": [
+          {
+            "type": "order",
+            "number": "4809"
+          }
+        ]
+      },
+      {
+        "role": "shopper",
+        "text": "Can someone check?"
+      },
+      {
+        "role": "bot",
+        "text": "Yes. I've asked our team to check the payment and email you.",
+        "attachments": [
+          {
+            "type": "note",
+            "label": "Ticket T-0982",
+            "text": "Refund date for cancelled order 4809"
+          }
+        ]
+      }
+    ],
+    "ticketId": "T-0982"
+  },
+  {
+    "id": "C-0930",
+    "minutesAgo": 305,
+    "shopper": "Guest",
+    "status": "resolved",
+    "tags": [
+      "Product search"
+    ],
+    "language": "English",
+    "messages": [
+      {
+        "role": "shopper",
+        "text": "Which of your shoes are vegan?"
+      },
+      {
+        "role": "bot",
+        "text": "Pacer Lite and Tempo Runner contain no animal materials.",
+        "attachments": [
+          {
+            "type": "products",
+            "skus": [
+              "FL-103",
+              "FL-101"
+            ]
+          }
+        ]
+      },
+      {
+        "role": "shopper",
+        "text": "Thanks, going with the coral ones"
+      }
+    ]
+  },
+  {
+    "id": "C-0929",
+    "minutesAgo": 331,
+    "shopper": "Oliver Grant",
+    "status": "resolved",
+    "tags": [
+      "Return"
+    ],
+    "language": "English",
+    "messages": [
+      {
+        "role": "shopper",
+        "text": "Did you get my return? Order 4781"
+      },
+      {
+        "role": "bot",
+        "text": "Not yet. We've sent your label and we're waiting for the parcel to arrive back. Refunds take 3 to 5 working days after that.",
+        "attachments": [
+          {
+            "type": "order",
+            "number": "4781"
+          }
+        ]
+      },
+      {
+        "role": "shopper",
+        "text": "OK, I'll post it tomorrow"
+      }
+    ]
+  }
+]

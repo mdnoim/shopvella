@@ -1,0 +1,13 @@
+{
+  "name": "Fable & Lace",
+  "currency": "USD",
+  "demoCustomer": { "name": "Ines Valcourt", "email": "ines@example.com" },
+  "returnWindowDays": 30,
+  "welcomeOffer": { "code": "HELLO10", "label": "10% off your first order" },
+  "bot": {
+    "name": "Vella",
+    "tone": "friendly",
+    "brandColor": "auto",
+    "greeting": "Hi, I'm Vella. I can track an order, find you something to wear or start a return. What do you need?"
+  }
+}
